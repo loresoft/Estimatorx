@@ -4,15 +4,15 @@
     <CentralPackageTransitivePinningEnabled>false</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Arbiter.CommandQuery" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.CommandQuery.Endpoints" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.CommandQuery.EntityFramework" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.Communication" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.Components" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.Dispatcher.Client" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.Dispatcher.Server" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.Health" Version="7.0.0-beta.4" />
-    <PackageVersion Include="Arbiter.OpenTelemetry.Server" Version="7.0.0-beta.4" />
+    <PackageVersion Include="Arbiter.CommandQuery" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.CommandQuery.Endpoints" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.CommandQuery.EntityFramework" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.Communication" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.Components" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.Dispatcher.Client" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.Dispatcher.Server" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.Health" Version="7.2.1" />
+    <PackageVersion Include="Arbiter.OpenTelemetry.Server" Version="7.2.1" />
     <PackageVersion Include="AspNet.Security.OAuth.GitHub" Version="11.0.0" />
     <PackageVersion Include="AssemblyMetadata.Generators" Version="2.2.0" />
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
@@ -22,20 +22,22 @@
     <PackageVersion Include="Equatable.Generator" Version="3.0.0" />
     <PackageVersion Include="FluentValidation" Version="12.2.0" />
     <PackageVersion Include="Injectio" Version="6.3.0" />
-    <PackageVersion Include="LoreSoft.Blazor.Controls" Version="14.0.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Authentication.Facebook" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Authentication.Google" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Authentication.MicrosoftAccount" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.DataProtection.EntityFrameworkCore" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="7.1.2" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.Caching.Hybrid" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="11.0.0" />
+    <PackageVersion Include="LoreSoft.Blazor.Controls" Version="14.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.Facebook" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.Google" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Authentication.MicrosoftAccount" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.DataProtection.EntityFrameworkCore" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <PackageVersion Include="Microsoft.Data.SqlClient.Extensions.Azure" Version="8.0.0" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Caching.Hybrid" Version="11.1.0" />
+    <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.13" />
     <PackageVersion Include="MinVer" Version="8.0.0" />
     <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.0.0" />
@@ -43,6 +45,6 @@
     <PackageVersion Include="Testcontainers.MsSql" Version="4.17.0" />
     <PackageVersion Include="Testcontainers.Postgresql" Version="4.17.0" />
     <PackageVersion Include="XUnit.Hosting" Version="5.0.0" />
-    <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.3" />
+    <PackageVersion Include="xunit.v3.mtp-v2" Version="4.0.4" />
   </ItemGroup>
 </Project>

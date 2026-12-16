@@ -4,6 +4,7 @@ using Arbiter.CommandQuery;
 using Arbiter.CommandQuery.Endpoints;
 using Arbiter.Dispatcher.Server;
 using Arbiter.OpenTelemetry.Server;
+using Arbiter.Server;
 
 using EstimatorX.Data;
 using EstimatorX.Extensions;
@@ -179,7 +180,7 @@ public static class Program
 
         app.UseRequestLogging(config =>
         {
-            config.IncludeRequestBody = true;
+            config.IncludeRequestBody = RequestBodyLogging.OnError;
             config.IgnorePath("/_framework/**");
             config.IgnorePath("/_content/**");
             config.IgnorePath("/livez");
